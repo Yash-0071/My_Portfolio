@@ -1,3 +1,133 @@
+<<<<<<< HEAD
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    line-height: 1.5;
+}
+body{
+    background-color: rgb(184, 237, 255);
+}
+header{ 
+    padding:10px 20px;
+    min-height: 70px;
+    background-color: rgb(0, 255, 221);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+nav{
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.top{
+    height:70px;
+    width: 70px;
+    bottom: 20px;
+    right:20px;
+    border: none;
+    border-radius: 50px;
+    position: fixed;
+    background-color: #ffa4a4;
+    box-shadow: 0px 4px 6px;
+}
+img{
+    width: 250px;
+    height: 300px;
+}
+.button{
+    height: 20px;
+    width: 100px;
+    border: none;
+    border-radius: 5px;
+}
+.button:hover{
+    color: white;
+    background-color:blue;
+}
+ol{
+    padding: 20px;
+}
+section{
+    padding: 40px;
+    border: gray;
+    border-radius: 10px;
+    margin: 10px 10px 10px 10px;
+    box-shadow: 0px 0px 10px;
+}
+.about p{
+    text-align: center;
+}
+#About{
+    text-align: center;
+}
+#Education p{
+    padding-left: 60px;
+}
+.skill{
+    height: 40px;
+    width: 100px;
+    font-size:.4cm;
+    border: none;
+    border-radius: 5px;
+    background-color: bisque;
+}
+footer{
+    height: 100px;
+    background-color: black;
+    text-align: center;
+    color:aliceblue;
+}
+@media screen and (max-width: 768px){
+    header{
+        display:flex;
+        flex-direction: column;
+        padding: 10px;
+        text-align: center;
+        gap: 10px;
+    }
+    nav{
+        width: auto;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+    }
+    .button{
+        width: 100px;
+        height: 30px;
+    }
+    section{
+        padding: 20px;
+        margin: 10px;
+    }
+    ol{
+        padding: 20px;
+    }
+    .skill{
+        width: 120px;
+        margin: 5px;
+    }
+    .top{
+        width: 50px;
+        height: 50px;
+        right: 10px;
+        bottom: 10px;
+    }
+    img{
+        max-width: 100%;
+        height: auto;
+    }
+    #Education p{
+        padding-left: auto;
+        
+    }
+    footer{
+        height: auto;
+        padding: 20px;
+    }
+=======
 *{
     margin: 0;
     padding: 0;
@@ -126,4 +256,5 @@ footer{
         height: auto;
         padding: 20px;
     }
+>>>>>>> f1214a17ca01a128a0efa65afea9eb7b42e8f2b8
 }
